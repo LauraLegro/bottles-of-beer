@@ -1,0 +1,54 @@
+body {
+  font-family: Georgia, serif;
+  max-width: 900px;
+  margin: 80px auto;
+  padding: 0 20px;
+  background: #88c4cc;
+  color: #111;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.25rem;
+  margin-bottom: 40px;
+}
+
+p {
+  color: #f5eded;
+  font-size: 18px;
+  font-weight: bolder;
+  margin-bottom: 2rem;
+}
+
+button {
+  padding: 10px 24px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-right: 10px;
+  margin-bottom: 2rem;
+}
+button:hover {
+  background-color: black;
+  color: white;
+  padding: 10px 24px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  margin-right: 10px;
+  margin-bottom: 2rem;
+}
+
+#output {
+  text-align: center;
+  font-family: monospace;
+  background-color: rgb(226, 226, 215);
+  opacity: 0.9;
+  font-size: 1rem;
+  line-height: 1.8;
+  width: 500px;
+  max-height: 400px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  padding: 16px;
+  margin: 0 auto;
+}
